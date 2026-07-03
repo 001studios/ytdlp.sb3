@@ -1,3 +1,5 @@
+<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/25588ea7-24eb-446e-981b-b5ee6b405e14" />
+
 # ytdlp.sb3
 A simple interface for YT DLP made in TurboWarp and tauri
 
